@@ -1,0 +1,121 @@
+:root {
+  --grueso: 700;
+  --mediano: 500;
+  --delgado: 300;
+  --boton-color: rgb(147, 17, 17);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "gg sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  background-color: #f6f6f6;
+  color: #23272a;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.ancho {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+  color: black;
+  font-weight: var(--mediano);
+}
+
+.menu a {
+  border-bottom: 2px solid transparent;
+  text-transform: uppercase;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+  border-bottom-color: red;
+}
+
+.carrusel {
+  position: relative;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+}
+
+.hero_imagen img {
+  display: block;
+  float: none;
+  width: 100%;
+  height: auto;
+}
+
+.hero_texto {
+  position: absolute;
+  top: 50%;
+  right: 8%;
+  transform: translateY(-50%);
+  width: 30%;
+  text-align: right;
+}
+
+.hero_titulo {
+  margin-bottom: 16px;
+  color: var(--boton-color);
+  font-size: clamp(2rem, 5vw, 5rem);
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.hero_boton {
+  margin-top: 24px;
+}
+
+.hero_boton a {
+  display: inline-block;
+  padding: 16px 48px;
+  border-radius: 4px;
+  background-color: var(--boton-color);
+  color: white;
+  font-weight: var(--grueso);
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.carrusel .rslides_nav {
+  position: absolute;
+  top: 50%;
+  z-index: 3;
+  transform: translateY(-50%);
+  padding: 8px;
+  font-size: 36px;
+  line-height: 1;
+  color: #555;
+}
+
+.carrusel .prev {
+  left: 12px;
+}
+
+.carrusel .next {
+  right: 12px;
+}
