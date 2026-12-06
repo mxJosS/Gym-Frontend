@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tarea 123 Unidad 3</title>
 
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css"
+    />
     <link rel="stylesheet" href="responsiveslides.css" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="responsive.css" />
@@ -98,14 +102,14 @@
       </section>
 
       <section>
-        <div class="ancho">
-          <div class="titulo">
-              <h1>Services</h1>
-            </div>
+        <article class="ancho">
+          <div class="titulo wow fadeInDown">
+            <h1>Services</h1>
+          </div>
           <div class="contenedor">
             <div class="tarjetas">
               <!-- Tarjeta 1 -->
-              <div class="tarjeta">
+              <div class="tarjeta wow fadeInUp" data-wow-delay="0.0s">
                 <div class="icono">
                   <a href="#"><i class="fas fa-award"></i></a>
                 </div>
@@ -116,7 +120,7 @@
               </div>
 
               <!-- Tarjeta 2 -->
-              <div class="tarjeta">
+              <div class="tarjeta wow fadeInUp" data-wow-delay="0.2s">
                 <div class="icono">
                   <a href="#"><i class="fas fa-dumbbell"></i></a>
                 </div>
@@ -126,7 +130,7 @@
                 </div>
               </div>
               <!-- Tarjeta 3 -->
-              <div class="tarjeta">
+              <div class="tarjeta wow fadeInUp" data-wow-delay="0.4s">
                 <div class="icono">
                   <a href="#"><i class="fas fa-file-invoice"></i></a>
                 </div>
@@ -136,7 +140,7 @@
                 </div>
               </div>
               <!-- Tarjeta 4 -->
-              <div class="tarjeta">
+              <div class="tarjeta wow fadeInUp" data-wow-delay="0.6s">
                 <div class="icono">
                   <a href="#"><i class="fas fa-users"></i> </a>
                 </div>
@@ -147,14 +151,54 @@
               </div>
             </div>
           </div>
+        </article>
+      </section>
+      <section class="ancho">
+        <div class="galeria">
+          <div class="galeria_fotos wow fadeInLeft">
+            <img src="images/foto1.jpg" alt="Mujeres en clase grupal" />
+            <img src="images/foto2.jpg" alt="Área de pesas del gimnasio" />
+            <img src="images/foto3.jpg" alt="Mujer entrenando" />
+            <img src="images/foto4.jpg" alt="Atleta en la pista" />
+          </div>
+
+          <div class="galeria_texto wow fadeInRight">
+            <h3 class="galeria_titulo">
+              gallery
+              <span>fitness</span> club
+            </h3>
+            <p>
+              Profit is the fitness club that makes fitness totally accessible
+              to everybody. We promise to help people from all walks of life
+              achieve their individual health and fitness goals — no matter
+              their shape, age, and experience.
+            </p>
+            <div class="hero_boton">
+              <a href="#">Join Now</a>
+            </div>
+          </div>
         </div>
       </section>
     </main>
+<footer class="ancho">
+  <div class="linea_gris"></div>
+  <div class="derechos">
+    <p>© 2020 Profit. Privacy Policy.</p>
+  </div>
+  <div class="redes">
+    <a class="redes-link" href="#"><i class="fab fa-facebook-f"></i></a>
+    <a class="redes-link" href="#"><i class="fab fa-twitter"></i></a>
+    <a class="redes-link" href="#"><i class="fab fa-instagram"></i></a>
+  </div>
 
+</footer>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
     <!-- Para esta parte del script profe, la verdad me apoyé de la IA y unos videos de yt, ya que como falté por el Innovatecnm no entendí muy bien como es que implementaron esta parte del slide, si nota algo raro es por que me base de ellos. -->
+    <script src="wow.min.js"></script>
     <script>
+      new WOW().init();
+
       $(function () {
         $("#slides").responsiveSlides({
           auto: false,

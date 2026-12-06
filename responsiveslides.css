@@ -10,3 +10,13 @@
   left: 0;
   width: 100%;
 }
+@media (max-width: 780px){
+  .tarjetas{
+     flex-wrap: wrap;
+  }
+}
+
+
+
+
+
