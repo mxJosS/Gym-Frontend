@@ -3,6 +3,7 @@
   --mediano: 500;
   --delgado: 300;
   --boton-color: #ff4048;
+  --gris: #f5f5f5;
 }
 
 * {
@@ -15,10 +16,12 @@ body {
   font-family: "gg sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 16px;
   line-height: 1.5;
-  background-color: #f6f6f6;
+  background-color: white;
   color: #23272a;
 }
-
+html{
+  scroll-behavior: smooth;
+}
 a {
   text-decoration: none;
   color: inherit;
@@ -212,11 +215,23 @@ span {
   margin: 40px 0;
 }
 .redes-link{
-  border: 1px solid var(--boton-color);
+  border-radius: 50%;
+  border: 3px solid var(--gris);
+  padding: 8px;
 }
-
-
-
+.redes a{
+ color: var(--boton-color);
+ font-size: 25px;
+  line-height: 1;
+}
+.contenedor_footer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.boton_menu {
+  display: none;
+}
 
 
 

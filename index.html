@@ -9,7 +9,6 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css"
     />
-    <link rel="stylesheet" href="responsiveslides.css" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="responsive.css" />
     <link
@@ -30,7 +29,11 @@
             <img src="images/logo.png" alt="Logo de Profit" />
           </div>
 
-          <nav class="menu" aria-label="Main navigation">
+          <button class="boton_menu" id="boton_menu" aria-label="Abrir menú">
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          </button>
+
+          <nav class="menu" id="menu" aria-label="Main navigation">
             <a href="#">Home</a>
             <a href="#">Services</a>
             <a href="#">Gallery</a>
@@ -95,11 +98,7 @@
           </li>
         </ul>
       </section>
-      <section>
-        <div>
-          <div></div>
-        </div>
-      </section>
+      
 
       <section>
         <article class="ancho">
@@ -180,18 +179,20 @@
         </div>
       </section>
     </main>
-<footer class="ancho">
-  <div class="linea_gris"></div>
-  <div class="derechos">
-    <p>© 2020 Profit. Privacy Policy.</p>
-  </div>
-  <div class="redes">
-    <a class="redes-link" href="#"><i class="fab fa-facebook-f"></i></a>
-    <a class="redes-link" href="#"><i class="fab fa-twitter"></i></a>
-    <a class="redes-link" href="#"><i class="fab fa-instagram"></i></a>
-  </div>
-
-</footer>
+    <footer class="ancho">
+      <div class="linea_gris"></div>
+      <div class="contenedor_footer">
+        <div class="derechos">
+          <p>© 2020 Profit. Privacy Policy.</p>
+        </div>
+        <div class="redes">
+          <a class="redes-link" href="#"><i class="fab fa-facebook-f"></i></a>
+          <a class="redes-link" href="#"><i class="fab fa-twitter"></i></a>
+          <a class="redes-link" href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+    <br />
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
     <!-- Para esta parte del script profe, la verdad me apoyé de la IA y unos videos de yt, ya que como falté por el Innovatecnm no entendí muy bien como es que implementaron esta parte del slide, si nota algo raro es por que me base de ellos. -->
