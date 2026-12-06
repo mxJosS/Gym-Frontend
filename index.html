@@ -4,75 +4,169 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tarea 123 Unidad 3</title>
+
+    <link rel="stylesheet" href="responsiveslides.css" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="responsiveslides.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
   </head>
+
   <body>
     <br />
     <header>
-      <article class="ancho">
+      <div class="ancho">
         <div class="contenedor">
           <div class="logo">
             <img src="images/logo.png" alt="Logo de Profit" />
           </div>
-          <nav class="menu">
+
+          <nav class="menu" aria-label="Main navigation">
             <a href="#">Home</a>
             <a href="#">Services</a>
             <a href="#">Gallery</a>
             <a href="#">Coaches</a>
           </nav>
         </div>
-      </article>
+      </div>
     </header>
-    <section class="carrusel" aria-label="Fitness highlights">
-  <ul class="rslides" id="slides">
-    <li>
-      <div class="hero">
-        <div class="hero_imagen">
-          <img src="images/slide1.jpg" alt="First fitness slide">
-        </div>
-        <div class="hero_texto">
-          <h1 class="hero_titulo">Best<br>Fitness</h1>
-          <p>Our club is the best place to get fit and stay healthy.</p>
-          <div class="hero_boton">
-            <a href="#">Join Now</a>
-          </div>
-        </div>
-      </div>
-    </li>
 
-    <li>
-      <div class="hero">
-        <div class="hero_imagen">
-          <img src="images/slide2.jpg" alt="Second fitness slide">
-        </div>
-        <div class="hero_texto">
-          <h2 class="hero_titulo">Spacious<br>Gym</h2>
-          <p>Find the equipment you need for your workout.</p>
-          <div class="hero_boton">
-            <a href="#">Join Now</a>
-          </div>
-        </div>
-      </div>
-    </li>
+    <main>
+      <section class="carrusel ancho" aria-label="Fitness highlights">
+        <ul class="rslides" id="slides">
+          <li>
+            <div class="hero">
+              <div class="hero_imagen">
+                <img
+                  src="images/slide1.jpg"
+                  alt="Athlete exercising on a mat"
+                />
+              </div>
 
-    <li>
-      <div class="hero">
-        <div class="hero_imagen">
-          <img src="images/slide3.jpg" alt="Third fitness slide">
+              <div class="hero_texto">
+                <h1 class="hero_titulo">Best<br />Fitness</h1>
+                <p>Our club is the best place to get fit and stay healthy.</p>
+                <div class="hero_boton">
+                  <a href="#">Join Now</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <div class="hero">
+              <div class="hero_imagen">
+                <img src="images/slide2.jpg" alt="" />
+              </div>
+
+              <div class="hero_texto">
+                <h2 class="hero_titulo">Spacious<br />Gym</h2>
+                <p>Find the equipment you need for your workout.</p>
+                <div class="hero_boton">
+                  <a href="#">Join Now</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <div class="hero">
+              <div class="hero_imagen">
+                <img src="images/slide3.jpg" alt="" />
+              </div>
+
+              <div class="hero_texto">
+                <h2 class="hero_titulo">Group<br />Classes</h2>
+                <p>Train with friends and find a class you enjoy.</p>
+                <div class="hero_boton">
+                  <a href="#">Join Now</a>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section>
+        <div>
+          <div></div>
         </div>
-        <div class="hero_texto">
-          <h2 class="hero_titulo">Group<br>Classes</h2>
-          <p>Train with friends and find a class you enjoy.</p>
-          <div class="hero_boton">
-            <a href="#">Join Now</a>
+      </section>
+
+      <section>
+        <div class="ancho">
+          <div class="titulo">
+              <h1>Services</h1>
+            </div>
+          <div class="contenedor">
+            <div class="tarjetas">
+              <!-- Tarjeta 1 -->
+              <div class="tarjeta">
+                <div class="icono">
+                  <a href="#"><i class="fas fa-award"></i></a>
+                </div>
+                <div>
+                  <h2>Quality Service</h2>
+                  <p>lore ipsum dolor sit amet</p>
+                </div>
+              </div>
+
+              <!-- Tarjeta 2 -->
+              <div class="tarjeta">
+                <div class="icono">
+                  <a href="#"><i class="fas fa-dumbbell"></i></a>
+                </div>
+                <div>
+                  <h2>Spacious Gym</h2>
+                  <p>lore ipsum dolor sit amet</p>
+                </div>
+              </div>
+              <!-- Tarjeta 3 -->
+              <div class="tarjeta">
+                <div class="icono">
+                  <a href="#"><i class="fas fa-file-invoice"></i></a>
+                </div>
+                <div>
+                  <h2>Unique Fitness Programs</h2>
+                  <p>lore ipsum dolor sit amet</p>
+                </div>
+              </div>
+              <!-- Tarjeta 4 -->
+              <div class="tarjeta">
+                <div class="icono">
+                  <a href="#"><i class="fas fa-users"></i> </a>
+                </div>
+                <div>
+                  <h2>Group Classes</h2>
+                  <p>lore ipsum dolor sit amet</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-    </li>
-  </ul>
-</section>
+      </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
+    <!-- Para esta parte del script profe, la verdad me apoyé de la IA y unos videos de yt, ya que como falté por el Innovatecnm no entendí muy bien como es que implementaron esta parte del slide, si nota algo raro es por que me base de ellos. -->
+    <script>
+      $(function () {
+        $("#slides").responsiveSlides({
+          auto: false,
+          nav: true,
+          speed: 400,
+          prevText: "‹",
+          nextText: "›",
+        });
+
+        $(".carrusel .prev").attr("aria-label", "Previous slide");
+        $(".carrusel .next").attr("aria-label", "Next slide");
+      });
+    </script>
   </body>
 </html>

@@ -1,0 +1,12 @@
+.rslides {
+  position: relative;
+  display: flow-root;
+  overflow: hidden;
+  list-style: none;
+}
+
+.rslides > li {
+  top: 0;
+  left: 0;
+  width: 100%;
+}
